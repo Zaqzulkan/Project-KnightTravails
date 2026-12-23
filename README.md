@@ -18,6 +18,22 @@ Then run it:
 node knight.js
 ```
 
-It prints the number of moves and every square on the way. It does not play chess. Neither do I, really.
+```
+You made it in 6 moves, here is the breakdown :
+[ 0, 0 ]
+[ 2, 1 ]
+[ 4, 2 ]
+[ 6, 3 ]
+[ 4, 4 ]
+[ 6, 5 ]
+[ 7, 7 ]
+```
+
+That is the number of moves and every square on the way. It does not play chess. Neither do I, really.
+
+## What I practiced
+
+- Seeing a graph in something that does not look like one
+- Breadth first search with a queue and a set of visited squares
 
 Part of [The Odin Project](https://www.theodinproject.com/).
